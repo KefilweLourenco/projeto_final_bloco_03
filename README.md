@@ -1,73 +1,75 @@
-# React + TypeScript + Vite
+# Performance Goal Check - Bloco 03
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Branch
 
-Currently, two official plugins are available:
+`01_Componente_Home_navbar_footer`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Objetivo da branch
 
-## React Compiler
+Esta branch contempla somente a primeira etapa do projeto em React da Generation Brasil:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Construção inicial do projeto
+- Configuração do Tailwind CSS
+- Criação dos componentes `Navbar`, `Home` e `Footer`
+- Estilização simples com Tailwind e Flexbox
 
-## Expanding the ESLint configuration
+## O que foi implementado
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Projeto React com Vite e TypeScript
+- Configuração inicial do Tailwind CSS
+- Arquivo `index.css` com as diretivas do Tailwind
+- Limpeza dos arquivos padrão do Vite
+- Componente `Navbar` com nome da farmácia e links visuais
+- Página `Home` com título, subtítulo e área visual de apresentação
+- Componente `Footer` com informações do projeto
+- Renderização no `App.tsx` apenas de:
+  - `Navbar`
+  - `Home`
+  - `Footer`
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Bibliotecas utilizadas nesta etapa
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Tailwind CSS
+- React Router DOM
+- Axios
+- Phosphor Icons
+- React Spinners
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Observação:
+Nesta branch, as bibliotecas obrigatórias foram instaladas, mas recursos como rotas completas, consumo de API e demais funcionalidades futuras ainda não foram implementados.
+
+## Estrutura utilizada
+
+```bash
+src/
+  components/
+    footer/
+      Footer.tsx
+    navbar/
+      Navbar.tsx
+  pages/
+    home/
+      Home.tsx
+  App.tsx
+  App.css
+  index.css
+  main.tsx
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Como executar o projeto
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git checkout 01_Componente_Home_navbar_footer
+npm install
+npm run dev
 ```
+
+## Resultado esperado
+
+Ao abrir a aplicação, devem aparecer:
+
+- Navbar no topo
+- Home ao centro
+- Footer no final da página
+
+Tudo com estilização simples, usando Tailwind CSS e Flexbox, seguindo o padrão ensinado pela Generation Brasil.
