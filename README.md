@@ -2,35 +2,57 @@
 
 ## Branch
 
-`02_Rotas`
+`03_CRUD_Categoria`
 
 ## Implementado nesta branch
 
-- Configuracao do `BrowserRouter` no `main.tsx`
-- Configuracao das rotas no `App.tsx`
-- Rota `/` para `Home`
-- Rota `/categorias` para pagina provisoria `Categorias`
-- Rota `/cadastrarCategoria` para pagina provisoria `CadastrarCategoria`
-- Atualizacao da `Navbar` para usar `Link` do React Router DOM
+- Criacao da interface `Categoria`
+- Criacao da service com Axios
+- Consumo do backend local em `http://localhost:3000`
+- Listagem de categorias com `GET`
+- Cadastro de categoria com `POST`
+- Edicao de categoria com `PUT`
+- Exclusao de categoria com `DELETE`
+- Rotas para listar, cadastrar, editar e deletar categoria
 
 ## Estrutura adicionada nesta etapa
 
 ```bash
-src/pages/categorias/Categorias.tsx
-src/pages/cadastrarCategoria/CadastrarCategoria.tsx
+src/models/Categoria.ts
+src/services/Service.ts
+src/components/categorias/listaCategorias/ListaCategorias.tsx
+src/components/categorias/cardCategorias/CardCategorias.tsx
+src/components/categorias/formCategoria/FormCategoria.tsx
+src/components/categorias/deleteCategoria/DeleteCategoria.tsx
 ```
 
-## Como testar
+## Como testar localmente
+
+### Backend
 
 ```bash
-git checkout 02_Rotas
+npm install
+npm run start:dev
+```
+
+### Frontend
+
+```bash
+git checkout 03_CRUD_Categoria
 npm install
 npm run dev
 ```
 
+## Rotas da aplicacao
+
+- `/categorias`
+- `/cadastrarCategoria`
+- `/editarCategoria/:id`
+- `/deletarCategoria/:id`
+
 ## Validacao esperada
 
-- `Home` abre em `/`
-- `Categorias` abre em `/categorias`
-- `Cadastrar Categoria` abre em `/cadastrarCategoria`
-- `Navbar` e `Footer` continuam aparecendo na aplicacao
+- Listar categorias vindas do backend
+- Cadastrar nova categoria
+- Editar categoria existente
+- Deletar categoria existente
