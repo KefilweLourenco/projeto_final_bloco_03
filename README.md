@@ -2,74 +2,35 @@
 
 ## Branch
 
-`01_Componente_Home_navbar_footer`
+`02_Rotas`
 
-## Objetivo da branch
+## Implementado nesta branch
 
-Esta branch contempla somente a primeira etapa do projeto em React da Generation Brasil:
+- Configuracao do `BrowserRouter` no `main.tsx`
+- Configuracao das rotas no `App.tsx`
+- Rota `/` para `Home`
+- Rota `/categorias` para pagina provisoria `Categorias`
+- Rota `/cadastrarCategoria` para pagina provisoria `CadastrarCategoria`
+- Atualizacao da `Navbar` para usar `Link` do React Router DOM
 
-- Construção inicial do projeto
-- Configuração do Tailwind CSS
-- Criação dos componentes `Navbar`, `Home` e `Footer`
-- Estilização simples com Tailwind e Flexbox
-
-## O que foi implementado
-
-- Projeto React com Vite e TypeScript
-- Configuração inicial do Tailwind CSS
-- Arquivo `index.css` com as diretivas do Tailwind
-- Limpeza dos arquivos padrão do Vite
-- Componente `Navbar` com nome da farmácia e links visuais
-- Página `Home` com título, subtítulo e área visual de apresentação
-- Componente `Footer` com informações do projeto
-- Renderização no `App.tsx` apenas de:
-  - `Navbar`
-  - `Home`
-  - `Footer`
-
-## Bibliotecas utilizadas nesta etapa
-
-- Tailwind CSS
-- React Router DOM
-- Axios
-- Phosphor Icons
-- React Spinners
-
-Observação:
-Nesta branch, as bibliotecas obrigatórias foram instaladas, mas recursos como rotas completas, consumo de API e demais funcionalidades futuras ainda não foram implementados.
-
-## Estrutura utilizada
+## Estrutura adicionada nesta etapa
 
 ```bash
-src/
-  components/
-    footer/
-      Footer.tsx
-    navbar/
-      Navbar.tsx
-  pages/
-    home/
-      Home.tsx
-  App.tsx
-  App.css
-  index.css
-  main.tsx
+src/pages/categorias/Categorias.tsx
+src/pages/cadastrarCategoria/CadastrarCategoria.tsx
 ```
 
-## Como executar o projeto
+## Como testar
 
 ```bash
-git checkout 01_Componente_Home_navbar_footer
+git checkout 02_Rotas
 npm install
 npm run dev
 ```
 
-## Resultado esperado
+## Validacao esperada
 
-Ao abrir a aplicação, devem aparecer:
-
-- Navbar no topo
-- Home ao centro
-- Footer no final da página
-
-Tudo com estilização simples, usando Tailwind CSS e Flexbox, seguindo o padrão ensinado pela Generation Brasil.
+- `Home` abre em `/`
+- `Categorias` abre em `/categorias`
+- `Cadastrar Categoria` abre em `/cadastrarCategoria`
+- `Navbar` e `Footer` continuam aparecendo na aplicacao
