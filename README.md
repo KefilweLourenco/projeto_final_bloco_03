@@ -2,35 +2,58 @@
 
 ## Branch
 
-`02_Rotas`
+`04_feature_relacionamento_produto`
 
 ## Implementado nesta branch
 
-- Configuracao do `BrowserRouter` no `main.tsx`
-- Configuracao das rotas no `App.tsx`
-- Rota `/` para `Home`
-- Rota `/categorias` para pagina provisoria `Categorias`
-- Rota `/cadastrarCategoria` para pagina provisoria `CadastrarCategoria`
-- Atualizacao da `Navbar` para usar `Link` do React Router DOM
+- Integracao do frontend com o recurso `Produto`
+- Consumo do backend local em `http://localhost:3000`
+- Listagem de produtos com categoria relacionada
+- Cadastro de produto com selecao de categoria
+- Edicao de produto
+- Exclusao de produto
+- Novas rotas para produtos no frontend
+- Ajuste visual da Home com tema de farmacia
 
 ## Estrutura adicionada nesta etapa
 
 ```bash
-src/pages/categorias/Categorias.tsx
-src/pages/cadastrarCategoria/CadastrarCategoria.tsx
+src/models/Produto.ts
+src/components/produtos/listaProdutos/ListaProdutos.tsx
+src/components/produtos/cardProdutos/CardProdutos.tsx
+src/components/produtos/formProduto/FormProduto.tsx
+src/components/produtos/deleteProduto/DeleteProduto.tsx
 ```
 
-## Como testar
+## Rotas adicionadas
+
+- `/produtos`
+- `/cadastrarProduto`
+- `/editarProduto/:id`
+- `/deletarProduto/:id`
+
+## Como testar localmente
+
+### Backend
 
 ```bash
-git checkout 02_Rotas
+git checkout 03_CRUD_Produto_Relacionamento
+npm install
+npm run start:dev
+```
+
+### Frontend
+
+```bash
+git checkout 04_feature_relacionamento_produto
 npm install
 npm run dev
 ```
 
 ## Validacao esperada
 
-- `Home` abre em `/`
-- `Categorias` abre em `/categorias`
-- `Cadastrar Categoria` abre em `/cadastrarCategoria`
-- `Navbar` e `Footer` continuam aparecendo na aplicacao
+- Produtos listados com categoria relacionada
+- Cadastro de novo produto
+- Edicao de produto existente
+- Exclusao de produto existente
+- Navegacao funcionando entre Home, Categorias e Produtos
